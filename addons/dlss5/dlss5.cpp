@@ -322,8 +322,8 @@ void Dlss5::Evaluate(ID3D12Resource* color, ID3D12Resource* depth, ID3D12Resourc
 {
     if (!color || !output || color == output)
         Fail("Color and output have to be two textures.");
-    if (look.passCount < 1 || look.passCount > 10)
-        Fail("The pass count is %d, not 1 to 10.", look.passCount);
+    if (look.passCount < 1 || look.passCount > 16)
+        Fail("The pass count is %d, not 1 to 16.", look.passCount);
     const D3D12_RESOURCE_DESC in = color->GetDesc(), out = output->GetDesc();
     if (in.Width != out.Width || in.Height != out.Height)
         Fail("Color is %llux%u but output is %llux%u.", in.Width, in.Height, out.Width, out.Height);
