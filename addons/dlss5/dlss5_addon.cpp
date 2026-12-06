@@ -34,7 +34,7 @@
 namespace
 {
 // Every pass keeps its own copy of the network, about 290 MB at 1582x863.
-constexpr int kMostPasses = 4;
+constexpr int kMostPasses = 16;
 
 // In the order Addon::Frame reads their values.
 enum
